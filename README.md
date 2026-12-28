@@ -1,4 +1,4 @@
-# ChessVision 
+# ChessVision ♟️
 
 **A browser-based chess engine integration powered by Stockfish, with configurable analysis and board visualization.**
 
@@ -7,26 +7,24 @@ ChessVision is an experimental browser extension project that brings engine anal
 > [!WARNING]
 > **Read this before downloading or using ChessVision.**
 >
-> - Download ChessVision only from this original repository: **https://github.com/sxwik/ChessVision**. Avoid unofficial mirrors, repackaged downloads, and clones claiming to be official. They may contain altered code or malware.
-> - ChessVision can provide engine assistance and automated moves. Using engine assistance or automation during live games—especially rated games, tournaments, or games on third-party chess services—may violate those services' fair-play rules and can lead to account restrictions or bans.
-> - Only use ChessVision where you have permission. The creator does not endorse cheating or accept responsibility for account penalties resulting from use that violates a platform's rules. This notice does not override any rights or responsibilities that cannot legally be excluded.
-> - Review the source code before installing or running any browser extension.
+> - **Download only from this original repository and its Releases:** https://github.com/sxwik/ChessVision. Unofficial mirrors, repackaged downloads, and similarly named clones may contain altered code or malware.
+> - ChessVision provides engine assistance and automated move functionality. Using engine assistance or automation during live online games—especially rated games or tournaments—may violate a platform's fair-play rules and can result in account restrictions or bans.
+> - Use ChessVision only where it is expressly permitted. The creator is not responsible for bans, suspensions, rating adjustments, or other consequences arising from use of the tool. This statement does not exclude responsibilities that cannot legally be excluded.
+> - Review the source code and extension permissions before installing.
 
 ## Download and install
 
-The repository's source archive can be downloaded directly from GitHub:
+<ol>
+<li>Open the <a href="https://github.com/sxwik/ChessVision/releases/latest">official ChessVision Releases page</a>.</li>
+<li>Download <strong>chessvision.zip</strong> from the release assets. For the initial release, use <a href="https://github.com/sxwik/ChessVision/releases/download/v1.0.0/chessvision.zip">chessvision.zip — v1.0.0</a>.</li>
+<li>Extract the ZIP archive to a folder on your computer. Do not load the ZIP file directly.</li>
+<li>In Google Chrome, open <code>chrome://extensions</code>. In Microsoft Edge, open <code>edge://extensions</code>.</li>
+<li>Enable <strong>Developer mode</strong>.</li>
+<li>Click <strong>Load unpacked</strong> and select the extracted extension directory containing <code>manifest.json</code>.</li>
+<li>Once loaded, the ChessVision extension should appear in your browser's extensions list. Pin it from the extensions menu for convenient access.</li>
+</ol>
 
-**[Download the latest source ZIP](https://github.com/sxwik/ChessVision/archive/refs/heads/main.zip)**
-
-1. Open the official repository: https://github.com/sxwik/ChessVision.
-2. Select **Code → Download ZIP**, or use the download link above.
-3. Extract the ZIP file to a folder on your computer. Do not try to load the ZIP itself as an extension.
-4. In Chrome, open `chrome://extensions`. In Microsoft Edge, open `edge://extensions`.
-5. Turn on **Developer mode**.
-6. Select **Load unpacked** and choose the extracted ChessVision extension folder—the folder containing `manifest.json`.
-7. If the extension loads successfully, its icon should appear in the browser's extensions area. Pin it if you want quicker access.
-
-**Important:** The repository currently needs a complete extension package containing `manifest.json` and its required source/assets before these installation steps can work. If GitHub does not show a downloadable, ready-to-load extension folder, wait for a packaged release rather than installing an incomplete checkout.
+If the extracted archive contains an additional enclosing folder, open it and select the actual extension directory—the one containing `manifest.json`.
 
 ## Features
 
