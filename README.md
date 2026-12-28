@@ -1,4 +1,4 @@
-# ChessVision ♟️
+# ChessVision 
 
 **A browser-based chess engine integration powered by Stockfish, with configurable analysis and board visualization.**
 
